@@ -1,16 +1,35 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Hasnain Ahamed Bilash, Software Engineer" src="assets/banner-light.svg" width="100%">
+</picture>
 
-<!--
-**HasnainBilash/HasnainBilash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build full-stack web applications with Next.js, TypeScript and PostgreSQL, with a focus on relational data modelling, role-based security and CI/CD. Computer Science graduate, BRAC University (2026). Software engineer at Alharih.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[LandlordLink](https://github.com/HasnainBilash/LandlordLink)**  
+Property management platform for landlords and tenants: leases, rent, bills and payments. Includes an AI assistant using Gemini function calling (English and Bangla), arrears and vacancy analytics on a nightly metrics pipeline, role-based access, CSP nonces and rate limiting.  
+Next.js · TypeScript · PostgreSQL · Prisma · Auth.js · GitHub Actions · [Live demo](ADD-URL)
+
+**[RideFinder](https://github.com/HasnainBilash/RideFinder)**  
+Ride-booking platform with separate rider and driver dashboards, location-based driver matching and trip tracking.  
+Next.js · TypeScript · Prisma · PostgreSQL · Google Maps API · [Live demo](ADD-URL)
+
+**[prophasis](https://github.com/HasnainBilash/prophasis)**  
+ADD ONE SENTENCE.  
+TypeScript
+
+## Research
+
+Developing a web-based screening questionnaire for dyslexia among Bangla-speaking adolescents, as an undergraduate thesis.
+
+## Stack
+
+TypeScript, JavaScript, Python, PHP  
+Next.js, React, NestJS, Laravel, Prisma, Auth.js  
+PostgreSQL, MySQL, MongoDB, SQLite  
+Git, GitHub Actions, Vercel, Postman
+
+## Contact
+
+[Portfolio](ADD-URL) · [LinkedIn](ADD-URL) · [Email](mailto:ADD-EMAIL)
