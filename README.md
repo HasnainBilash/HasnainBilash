@@ -15,10 +15,6 @@ Next.js · TypeScript · PostgreSQL · Prisma · Auth.js · GitHub Actions · [L
 Ride-booking platform with separate rider and driver dashboards, location-based driver matching and trip tracking.  
 Next.js · TypeScript · Prisma · PostgreSQL · Google Maps API · [Live demo](ADD-URL)
 
-**[prophasis](https://github.com/HasnainBilash/prophasis)**  
-ADD ONE SENTENCE.  
-TypeScript
-
 ## Research
 
 Developing a web-based screening questionnaire for dyslexia among Bangla-speaking adolescents, as an undergraduate thesis.
