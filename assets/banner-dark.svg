@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-label="Hasnain Ahamed Bilash, Software Engineer">
+  <title>Hasnain Ahamed Bilash, Software Engineer</title>
+  <line x1="4" y1="20" x2="996" y2="20" stroke="#8B949E" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="4" y="92" font-family="Georgia, 'Times New Roman', Times, serif" font-size="52" letter-spacing="1" fill="#E6EDF3">Hasnain Ahamed Bilash</text>
+  <line x1="4" y1="114" x2="64" y2="114" stroke="#C9A66B" stroke-width="2"/>
+  <text x="4" y="144" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#8B949E">SOFTWARE ENGINEER  ·  FULL-STACK WEB</text>
+  <text x="4" y="168" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1" fill="#8B949E" fill-opacity="0.85">Dhaka, Bangladesh</text>
+  <line x1="4" y1="186" x2="996" y2="186" stroke="#8B949E" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
